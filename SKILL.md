@@ -3,8 +3,8 @@ name: sharpen-the-saw
 description: Assess and plan balanced self-renewal across Covey's four dimensions to maintain and enhance personal effectiveness.
 license: MIT
 metadata:
+  version: 1.0.4963
   author: sethmblack
-  version: 1.0.4962
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - sharpen-the-saw
